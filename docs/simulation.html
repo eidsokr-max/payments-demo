@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>المحاكاة: إزاي الدفع بيمشي في 5 خطوات | مثال تعليمي</title>
+<meta name="description" content="محاكاة تعليمية لبوابة دفع في المتصفح: نية دفع، صفحة بوابة، ويب هوك بتوقيع HMAC، وتأكيد من البوابة. مفيش فلوس حقيقية." />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="demo-strip">تعليمي <span>•</span> مفيش فلوس حقيقية ولا بيانات كارت حقيقية</div>
+
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="dot">💳</span> مثال بوابة دفع</a>
+    <nav class="header-links">
+      <a class="btn btn-ghost btn-sm" href="index.html">صفحة المتجر</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/eidsokr-max/payments-demo">الكود على GitHub</a>
+    </nav>
+  </header>
+
+  <h1>إزاي الدفع بيمشي: خمس خطوات</h1>
+  <p class="lede">
+    دوس "ادفع" وامشي مع الخطوات واحدة واحدة. كل حاجة هنا بتحصل في المتصفح بتاعك،
+    والتوقيع (HMAC) بيتحسب قدامك بجد، مش تمثيل.
+  </p>
+
+  <div class="lanes">
+    <div class="lane customer" id="lane-customer">
+      <div class="lane-title"><span class="lane-ico">👤</span> العميل</div>
+      <div class="lane-sub">المتصفح: بيشوف المنتج ويدفع</div>
+    </div>
+    <div class="lane merchant" id="lane-merchant">
+      <div class="lane-title"><span class="lane-ico">🖥️</span> سيرفرك</div>
+      <div class="lane-sub">بيعمل الأوردر وبيتحقق</div>
+    </div>
+    <div class="lane gateway" id="lane-gateway">
+      <div class="lane-title"><span class="lane-ico">🏦</span> البوابة</div>
+      <div class="lane-sub">Paymob / Kashier</div>
+    </div>
+  </div>
+
+  <div class="steps" id="steps"></div>
+
+  <div class="card stage" id="stage"></div>
+
+  <div class="console" id="console" aria-live="polite"></div>
+
+  <p class="footnote">
+    المحاكاة دي بتعمل نفس اللي بيعمله <code>server/server.js</code>، بس في المتصفح
+    عشان تقدر تشوفها من غير ما تشغّل أي حاجة. الكود الحقيقي في الريبو.
+  </p>
+</div>
+
+<script src="simulation.js"></script>
+</body>
+</html>
