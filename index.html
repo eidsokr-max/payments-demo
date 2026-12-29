@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>متجر تجريبي | مثال تعليمي لبوابة دفع</title>
+<meta name="description" content="مثال تعليمي لبوابة دفع: صفحة متجر بمنتج وهمي وزرار دفع. مفيش فلوس حقيقية." />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="demo-strip">تعليمي <span>•</span> مفيش فلوس حقيقية ولا بيانات كارت حقيقية</div>
+
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="dot">💳</span>
+      متجر الموبايلات
+    </a>
+    <nav class="header-links">
+      <a class="btn btn-ghost btn-sm" href="simulation.html">شوف المحاكاة</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/eidsokr-max/payments-demo">الكود على GitHub</a>
+    </nav>
+  </header>
+
+  <h1>صفحة المتجر (اللي انت بنيتها)</h1>
+  <p class="lede">
+    دي صفحة موقعك انت. فيها منتج وسعر وزرار دفع. لاحظ إن مفيش هنا أي خانة لرقم الكارت.
+    الخانات دي بتظهر في الصفحة اللي بعد كده، ودي صفحة <strong>البوابة</strong> مش صفحتك.
+  </p>
+
+  <div class="card">
+    <div class="product">
+      <div class="product-art" aria-hidden="true">
+        <svg viewBox="0 0 120 200" xmlns="http://www.w3.org/2000/svg">
+          <rect x="8" y="4" width="104" height="192" rx="18" fill="#1f2937"/>
+          <rect x="14" y="10" width="92" height="180" rx="14" fill="#e5e7eb"/>
+          <rect x="14" y="10" width="92" height="42" rx="14" fill="#2563eb"/>
+          <rect x="14" y="40" width="92" height="12" fill="#2563eb"/>
+          <rect x="24" y="22" width="30" height="6" rx="3" fill="#93c5fd"/>
+          <circle cx="60" cy="112" r="22" fill="#c7d2fe"/>
+          <circle cx="60" cy="112" r="10" fill="#6366f1"/>
+          <rect x="38" y="152" width="44" height="7" rx="3.5" fill="#9ca3af"/>
+          <rect x="48" y="166" width="24" height="7" rx="3.5" fill="#d1d5db"/>
+        </svg>
+      </div>
+      <div>
+        <p class="product-name">موبايل X100 — 128 جيجا</p>
+        <div class="specs">
+          <span class="badge">شاشة 6.5"</span>
+          <span class="badge">كاميرا 50 ميجا</span>
+          <span class="badge">ضمان سنة</span>
+        </div>
+        <div class="price">8,500 <small>جنيه</small></div>
+        <div class="row-actions">
+          <button class="btn btn-primary" id="payBtn">ادفع الآن</button>
+        </div>
+        <p class="hint">هتدوس، وهتلاقي نفسك في صفحة تانية خالص (صفحة البوابة).</p>
+      </div>
+    </div>
+    <div id="notice"></div>
+  </div>
+
+  <p class="footnote">
+    عايز تشوف الفلو كله من غير ما تشغّل سيرفر؟
+    <a href="simulation.html">افتح المحاكاة</a>.
+  </p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
